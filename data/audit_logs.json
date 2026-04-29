@@ -1,0 +1,7 @@
+[
+  {
+    "service_account": "payment-sa",
+    "action": "KEY_ROTATED",
+    "timestamp": "2026-01-01T09:55:00"
+  }
+]
